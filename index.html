@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎉 Happy New Year 2025!</title>
+    <meta
+      name="description"
+      content="A personalized New Year greeting just for you!"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Particles Container -->
+    <div id="particles"></div>
+
+    <!-- Fireworks Container -->
+    <div id="fireworks"></div>
+
+    <!-- Snow Container -->
+    <div id="snow"></div>
+
+    <!-- Main Content -->
+    <main class="container">
+      <div class="greeting-card">
+        <div class="sparkle-border"></div>
+
+        <div class="year-display">
+          <span class="year-old">2025</span>
+          <span class="arrow">→</span>
+          <span class="year-new">2026</span>
+        </div>
+
+        <h1 class="greeting-text" id="greeting"></h1>
+
+        <h2 class="user-name" id="userName"></h2>
+
+        <p class="wish-text" id="wishText"></p>
+
+        <div class="countdown" id="countdown">
+          <div class="countdown-item">
+            <span class="countdown-value" id="days">00</span>
+            <span class="countdown-label" id="daysLabel">Days</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="hours">00</span>
+            <span class="countdown-label" id="hoursLabel">Hours</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="minutes">00</span>
+            <span class="countdown-label" id="minutesLabel">Minutes</span>
+          </div>
+          <div class="countdown-item">
+            <span class="countdown-value" id="seconds">00</span>
+            <span class="countdown-label" id="secondsLabel">Seconds</span>
+          </div>
+        </div>
+
+        <div class="celebration-emoji">🎊✨🎆</div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
